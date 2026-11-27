@@ -227,9 +227,9 @@ finished. Run again to start the mission.
 `camera.*`, `robot.*`, `mission.*`, `map.*`, `logger.*`, `battery.*` value.
 
 In-code tunables (the `_search_*`, `_approach_*`, `_carry_*`, `_release_*`
-families in [`include/controller.hpp`](include/controller.hpp), plus the
+families in [`include/controller.hpp`](../include/controller.hpp), plus the
 obstacle gate / cox / pure-pursuit constants) require `make` after editing.
-See [`docs/tunables.md`](docs/tunables.md) for the full catalogue.
+See [`docs/tunables.md`](tunables.md) for the full catalogue.
 
 ### Single-shot drive (no SEARCH mission)
 
@@ -282,8 +282,8 @@ Log lines worth grepping for:
 
 ## 8. Further reading
 
-- [`docs/tunables.md`](docs/tunables.md) — every tunable with rationale.
-- [`docs/coordinate-frames.md`](docs/coordinate-frames.md) — body/world frame conventions, lidar offset.
-- [`docs/cox-tuning.md`](docs/cox-tuning.md) — localization tuning notes.
-- [`configs-readme.md`](configs-readme.md) — older `config.yml` reference (some sections superseded by `docs/tunables.md`).
-- [`docs/audit/`](docs/audit/) — design audits (state machine, etc).
+- [`docs/tunables.md`](tunables.md) — every tunable with rationale.
+- [`docs/coordinate-frames.md`](coordinate-frames.md) — body/world frame conventions, lidar offset.
+- [`docs/cox-tuning.md`](cox-tuning.md) — localization tuning notes.
+- [`configs-readme.md`](../configs-readme.md) — older `config.yml` reference (some sections superseded by `docs/tunables.md`).
+- [`docs/audit/`](audit/) — design audits (state machine, etc).
