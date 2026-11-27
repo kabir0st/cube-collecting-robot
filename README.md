@@ -164,10 +164,3 @@ src/, include/
 config.yml                runtime settings and colour calibration
 docs/                     operator guide, tuning notes, design audits
 ```
-
-## Running it and more docs
-
-- [Operator guide](docs/operator-guide.md): build, deploy to the Pi, calibrate colours, run the mission, troubleshoot
-- [Tunables](docs/tunables.md): every tuning constant and why it has its value
-- [Coordinate frames](docs/coordinate-frames.md) and [Cox tuning](docs/cox-tuning.md): localization details
-- [Design audits](docs/audit/): architecture, data flow and state-machine diagrams
